@@ -2,6 +2,8 @@
 
 ## 実装例
 
+Python
+
 ```py
 def init_fact(n,mod):
     fact,finv,inv = [1]*n,[1]*n,[1]*n
