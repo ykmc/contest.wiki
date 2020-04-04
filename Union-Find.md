@@ -1,7 +1,10 @@
 # Union Find
 
-```py
+## 実装例
 
+Python
+
+```py
 class UnionFind:
     def __init__(self, n):
         self.par = [i for i in range(n+1)]
