@@ -16,3 +16,11 @@ print(" ".join(map(str,ans))) # 1 2 3 4 5
 # 0埋め2桁数字
 print("{0:02d}".format(ans))
 ```
+
+# Sort
+
+## tupleのソート列を指定する
+```py
+A = [(1,999), (5,100), (10, 10)]
+A.sort(key = lambda x:x[1], reverse=True) # [(1,999), (5,100), (10,10)]
+```
