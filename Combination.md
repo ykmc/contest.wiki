@@ -21,5 +21,5 @@ def nCr(n,r,mod,fact,finv):
 
 
 mod = 10**9+7
-fact,finv,inv = init_fact(200000,modulo)
+fact,finv,inv = init_fact(200010, mod)
 ```
