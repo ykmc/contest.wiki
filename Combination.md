@@ -18,4 +18,8 @@ def nCr(n,r,mod,fact,finv):
         return 0
     else:
         return fact[n] * (finv[r] * finv[n-r] % mod) % mod
+
+
+mod = 10**9+7
+fact,finv,inv = init_fact(200000,modulo)
 ```
