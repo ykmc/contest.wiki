@@ -5,21 +5,23 @@
 Python
 
 ```py
-def init_fact(n,mod):
-    fact,finv,inv = [1]*n,[1]*n,[1]*n
-    for i in range(2,n):
-        fact[i] = (fact[i-1]*i) % mod
-        inv[i]  = mod - inv[mod%i] * (mod//i)%mod
-        finv[i] = finv[i-1] * inv[i] % mod
-    return (fact,finv,inv)
+class Combination:
+    def __init__(self, n, mod):
+        self.mod = mod
+        self.fact = [1]*n
+        self.finv = [1]*n
+        self.inv  = [1]*n
+        for i in range(2,n):
+            self.fact[i] = (self.fact[i-1]*i) % self.mod
+            self.inv[i]  = self.mod - self.inv[self.mod%i] * (self.mod//i)%self.mod
+            self.finv[i] = self.finv[i-1] * self.inv[i] % self.mod
  
-def nCr(n,r,mod,fact,finv):
-    if n<r:
-        return 0
-    else:
-        return fact[n] * (finv[r] * finv[n-r] % mod) % mod
-
+    def nCr(self, n, r):
+        if n<r:
+            return 0
+        else:
+            return self.fact[n] * (self.finv[r] * self.finv[n-r] % self.mod) % self.mod
 
 mod = 10**9+7
-fact,finv,inv = init_fact(200010, mod)
+Combination = Combination(200010, mod)
 ```
