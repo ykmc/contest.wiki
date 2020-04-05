@@ -1,5 +1,21 @@
 # Search
 
+## 全探索
+
+```py
+# N回
+for i in range(N):
+    hoge
+
+# 開始と終了の指定
+for i in range(A,B):
+    # A,A+1,A+2, ... , B-1
+
+# stepを指定
+for i in range(0,N,s):
+    # 0, s, 2s, ... , ks < N
+```
+
 ## bit全探索
 
 ```py
