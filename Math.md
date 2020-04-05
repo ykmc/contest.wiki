@@ -11,13 +11,24 @@ S = abs(ax*by - ay*bx)/2
 
 ```py
 from math import ceil,floor
+N=10, d=3
 
 # 切り上げ
-N=10, d=3
 ceil(N/d) # 10/3 = 3.33... -> 4
-(N-1)/d + 1) # ceilを使わない書き方
 
 # 切り捨て
 floor(N/d) # 10/3 = 3.333... -> 3
-(N//d) # floorを使わない書き方
+```
+
+mathモジュールを使わずに実装することもできる
+
+```py
+from math import ceil,floor
+N=10, d=3
+
+# 切り上げ
+(N-1)//d + 1) # 3+1
+
+# 切り捨て
+(N//d) # 3.333 -> 3
 ```
