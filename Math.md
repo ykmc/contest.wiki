@@ -1,5 +1,12 @@
 # Math
 
+## 最大公約数
+
+```py
+def gcd(a,b):
+  return a if b == 0 else gcd(b,a%b)
+```
+
 ## 三角形の面積
 
 O(0,0), A(ax,ay), B(bx,by) の時、三角形OABの面積
