@@ -23,7 +23,6 @@ floor(N/d) # 10/3 = 3.333... -> 3
 mathモジュールを使わずに実装することもできる
 
 ```py
-from math import ceil,floor
 N=10, d=3
 
 # 切り上げ
