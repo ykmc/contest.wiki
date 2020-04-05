@@ -21,3 +21,13 @@ while i < 2**N:
   111
   ```
 
+## 条件下での全探索
+
+- x,y,z合わせてN個
+  - https://atcoder.jp/contests/abc085/tasks/abc085_c
+
+```py
+for xi in range(N+1):
+    for yi in range(N+1-xi):
+        zi = N - (xi+yi)
+```
