@@ -31,3 +31,12 @@ for xi in range(N+1):
     for yi in range(N+1-xi):
         zi = N - (xi+yi)
 ```
+
+工夫せずに全探索するとTLEする
+```py
+for xi in range(N+1):
+    for yi in range(N+1):
+        for zi in range(N+1):
+            if xi+yi+zi == N:
+                hoge
+```
