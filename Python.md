@@ -1,3 +1,11 @@
+# sys
+
+## 再帰回数の上限を変更(default:1000)
+
+```py
+sys.setrecursionlimit(10**6)
+```
+
 # String
 
 ## 文字列の結合
