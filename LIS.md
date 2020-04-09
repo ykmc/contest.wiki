@@ -2,6 +2,8 @@
 
 ## 実装例
 
+classにしたけど、defでよかったんじゃないか説
+
 ```python
 class LIS():
     def __init__(self, a):
