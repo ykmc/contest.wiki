@@ -8,7 +8,7 @@ Python
 class UnionFind:
     def __init__(self, n):
         self.par = [i for i in range(n+1)]
-        self.rank = [0] * (n+1)
+        self.rank = [0]*(n+1)
     def find(self, x):
         if self.par[x] == x:
             return x
@@ -37,9 +37,9 @@ Python
 ```python
 class WeightedUnionFind:
     def __init__(self, n):
-        self.par = [i for i in range(n)]
-        self.rank = [0]*n
-        self.weight = [0]*n
+        self.par = [i for i in range(n+1)]
+        self.rank = [0]*(n+1)
+        self.weight = [0]*(n+1)
     
     def find(self, x):
         if self.par[x] == x:
