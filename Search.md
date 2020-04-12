@@ -72,7 +72,7 @@ def BFS(dq):
         for i in range(4):
             yi = y+dy[i]
             xi = x+dx[i]
-            if 0<=yi<=Y and 0<=xi<=X:
+            if 0<=yi<Y and 0<=xi<X:
                 if A[yi][xi] != "#" and A[yi][xi] == ".":
                     A[yi][xi] = A[y][x] + 1 
                     dq.append((yi,xi))
