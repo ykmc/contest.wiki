@@ -33,8 +33,14 @@ AA = sorted(A) # AA = [1,2,3,4,5], A = [5,2,4,3,1]
 A.sort() # A = [1,2,3,4,5]
 ```
 
-## tupleのソート列を指定する
+## ソート列を指定する
+
 ```py
+# tupleの配列
 A = [(1,999), (5,100), (10, 10)]
-A.sort(key = lambda x:x[1], reverse=True) # [(1,999), (5,100), (10,10)]
+A.sort(key=lambda x:x[1], reverse=True) # [(1,999), (5,100), (10,10)]
+
+# dict は配列に変換して扱う
+d = {"aaa":2 , "bbb"5:, "ccc":1}
+a = sorted(d.items(), key=lambda x:x[1], reverse=True) # [("bbb",5), ("aaa",2), ("ccc",1)]
 ```
