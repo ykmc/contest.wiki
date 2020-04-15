@@ -38,3 +38,32 @@ N=10, d=3
 # 切り捨て
 (N//d) # 3.333 -> 3
 ```
+
+# 行列の累乗
+
+ダブリングで高速に行う。とはいえPython3は配列の要素アクセスが遅いのでPyPy3じゃないと厳しいかも。
+
+```
+def matrix_prod(m1,m2):
+    h = len(m1)
+    w = len(m2[0])
+    m2trans = list(zip(*m2))
+    ret = [[None]*w for _ in range(h)]
+    for y in range(h):
+        for x in range(w):
+            v = 0
+            for a,b in zip(m1[y],m2trans[x]):
+                v ^= (a&b)
+            ret[y][x] = v
+    return ret
+ 
+def matrix_pow(X,n):
+    ret = None
+    mag = X
+    while n > 0:
+        if n & 1:
+            ret = mag if ret is None else matrix_prod(mag, ret)
+        mag = matrix_prod(mag, mag)
+        n >>= 1
+    return ret
+```
