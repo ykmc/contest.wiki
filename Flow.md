@@ -65,9 +65,11 @@ class Dinic:
 ```py
 # 必要な頂点数を引数に渡して初期化
 dinic = Dinic(N)
+
 # 辺を追加
 for a,b in AB:
     dinic.add_edge(a,b,1) # 1は辺のコスト, 必要に応じて変える
+
 # 0 -> N-1 へフローを流す
 ans = dinic.flow(0,N-1)
 ```
