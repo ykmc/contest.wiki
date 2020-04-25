@@ -1,10 +1,12 @@
 # Math
 
-## 最大公約数
+## 最大公約数と最小公倍数
 
 ```py
 def gcd(a,b):
     return a if b == 0 else gcd(b,a%b)
+def lcm(a,b):
+    return a*b // gcd(a,b)
 ```
 
 ## 三角形の面積
