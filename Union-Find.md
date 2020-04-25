@@ -27,6 +27,8 @@ class UnionFind:
     def check(self, x, y):
         return self.find(x) == self.find(y)
 ```
+- 参考
+  - 連結成分の個数を数える[ABC120-D](https://atcoder.jp/contests/abc120/submissions/12284671)
 
 # 重み付きUnionFind
 
