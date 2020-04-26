@@ -6,6 +6,14 @@
 sys.setrecursionlimit(10**6)
 ```
 
+# Number
+
+## 無限大
+
+```py
+inf = float("inf")
+```
+
 # String
 
 ## 文字列の結合
