@@ -1,3 +1,20 @@
+# Floyd-Warshall
+
+scipyを使う
+
+```py
+import numpy as np
+import scipy.sparse.csgraph as csg
+inf = float("inf")
+
+A = np.array([[inf]*N]*N)
+for a,b,t in ABT:
+    A[a-1][b-1] = t
+    A[b-1][a-1] = t
+
+A = csg.floyd_warshall(A)
+```
+
 # Dinic法
 
 ## 実装例
