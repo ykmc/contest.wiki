@@ -2,7 +2,7 @@
 
 ## 実装例
 
-Python
+modを使った実装例
 
 ```py
 class Combination:
@@ -24,4 +24,12 @@ class Combination:
 
 mod = 10**9+7
 Combination = Combination(200010, mod)
+```
+
+modを使えない場合の実装例
+
+```py
+import math
+def nCr(n, r):
+    return math.factorial(n) / (math.factorial(r) * math.factorial(n - r))
 ```
