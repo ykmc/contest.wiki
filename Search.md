@@ -16,6 +16,31 @@ for i in range(0,N,s):
     # 0, s, 2s, ... , ks < N
 ```
 
+## 二分探索
+
+- bisect_left
+  - 同じ大きさの要素がある場合に一番左のindexを返す
+  - 以下の例だと i は 4 になる
+    - 添字(4) は基準値以上
+    - 一つ小さな添字(4-1=3) は基準値より小さい
+- bisect_right
+  - 同じ大きさの要素がある場合に一番右のindexを返す
+  - 以下の例だと i は 7 になる
+- bisect
+  - bisect_right のエイリアスなので注意
+  
+```py
+from bisect import bisect_left
+A = [0,1,2,2,3,3,3,4,4,4,4]
+i = bisect_left(A,3) 
+# i : 4
+
+from bisect import bisect_right
+A = [0,1,2,2,3,3,3,4,4,4,4]
+i = bisect_right(A,3) 
+# i : 7
+```
+
 ## bit全探索
 
 ```py
