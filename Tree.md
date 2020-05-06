@@ -1,6 +1,6 @@
 # Tree
 
-## LCA (Lowest Common Ancestor)
+## LCA (Lowest Common Ancestor) : 最小共通祖先
 
 ```py
 class LowestCommonAncestor():
