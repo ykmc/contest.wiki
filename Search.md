@@ -118,3 +118,29 @@ A[sy-1][sx-1] = 0
 dq = deque([(sy-1,sx-1)])
 BFS(dq)
 ```
+
+- 有効グラフの最短経路
+  - S : 始点
+  - T : 終点
+  - dist[i] : i までの距離
+  - E[i] : 頂点i から移動可能な頂点の配列
+ 
+```py
+from collections import deque
+dq = deque([S])
+inf = float("inf")
+dist = [inf]*N
+dist[S] = 0
+
+while dq:
+    v = dq.popleft()
+    for e in E[v]:
+        if dist[e] != inf:
+            continue
+        dist[e] = dist[v]+1
+        if e==T:
+            print(dist[e])
+            sys.exit()
+        dq.append(e)
+```
+
