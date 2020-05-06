@@ -5,7 +5,7 @@
 ```py
 # N回
 for i in range(N):
-    hoge
+    # 0,1,2, ... , N-1
 
 # 開始と終了の指定
 for i in range(A,B):
