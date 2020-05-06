@@ -3,6 +3,7 @@
 ## LCA (Lowest Common Ancestor) : 最小共通祖先
 
 ```py
+sys.setrecursionlimit(10**8)
 class LowestCommonAncestor():
     def __init__(self,G,root = 0): #O(NlogN)
         self.N = len(G)
