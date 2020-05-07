@@ -22,6 +22,12 @@ class Combination:
         else:
             return self.fact[n] * (self.finv[r] * self.finv[n-r] % self.mod) % self.mod
 
+    def nPr(self, n, r):
+        if n<r:
+            return 0
+        else:
+            return self.fact[n] * self.finv[n-r] % self.mod
+
 mod = 10**9+7
 Combination = Combination(200010, mod)
 ```
