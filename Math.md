@@ -16,6 +16,17 @@ O(0,0), A(ax,ay), B(bx,by) の時、三角形OABの面積
 S = abs(ax*by - ay*bx)/2
 ```
 
+- 3点のなす符号付き面積
+  - 2点が線分の反対側にあるかどうかを判定する場合に, 符号が使える
+    - 2点A,Bが線分XYの反対側にある場合、SignedArea(X,Y,A) * SignedArea(X,Y,B) < 0 となる
+
+```py
+def SignedArea(x0,y0,x1,y1,x2,y2):
+    xa,ya = x1-x0,y1-y0
+    xb,yb = x2-x0,y2-y0
+    return (xa*yb - xb*ya) / 2
+```
+
 ## 小数点以下の切り捨て・切り上げ
 
 ```py
