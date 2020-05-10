@@ -15,6 +15,17 @@ for a,b,t in ABT:
 A = csg.floyd_warshall(A)
 ```
 
+自前実装
+
+- A は隣接行列
+
+```py
+for k in range(N):
+    for i in range(N):
+        for j in range(N):
+            A[i][j] = min(A[i][j], A[i][k]+A[k][j])
+```
+
 # Dinic法
 
 ## 実装例
