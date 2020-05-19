@@ -52,3 +52,18 @@ A.sort(key=lambda x:x[1], reverse=True) # [(1,999), (5,100), (10,10)]
 d = {"aaa":2 , "bbb"5:, "ccc":1}
 a = sorted(d.items(), key=lambda x:x[1], reverse=True) # [("bbb",5), ("aaa",2), ("ccc",1)]
 ```
+
+## 配列の出力
+
+```py
+A = [1,2,3,4,5]
+
+# そのまま
+print(A) # [1,2,3,4,5]
+
+# 文字列に変換して半角スペースで結合
+print(" ".join(map(str,A))) # 1 2 3 4 5
+
+# 同じことを簡潔に
+print(*A) # 1 2 3 4 5
+```
