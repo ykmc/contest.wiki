@@ -15,6 +15,13 @@ for a,b,t in ABT:
 A = csg.floyd_warshall(A)
 ```
 
+```py
+# g : 隣接行列
+from scipy.sparse.csgraph import csgraph_from_dense, floyd_warshall
+csg = csgraph_from_dense(g)
+d = floyd_warshall(csg, directed=False)
+```
+
 自前実装
 
 - A は隣接行列
