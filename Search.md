@@ -41,6 +41,24 @@ i = bisect_right(A,3)
 # i : 7
 ```
 
+自前実装
+
+```py
+def solve(x):
+    xxx
+
+ok = 0
+ng = T
+while ng > ok + 1:
+    mid = (ng + ok) // 2
+    if solve(mid):
+        ok = mid
+    else:
+        ng = mid
+
+print(ok)
+```
+
 ## bit全探索
 
 ```py
