@@ -26,6 +26,17 @@ ans = [1,2,3,4,5]
 print(" ".join(map(str,ans))) # 1 2 3 4 5
 ```
 
+## find(), rfind()
+
+```py
+S = "XAXXZXAZAAXXZAXXZXX"
+
+# 一番左の "A" のindex
+ai = S.find("A")
+# 一番右の "Z" のindex
+zi = S.rfind("Z")
+```
+
 ## 文字列のフォーマット
 
 ```py
