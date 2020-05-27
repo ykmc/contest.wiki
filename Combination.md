@@ -28,8 +28,14 @@ class Modinv:
         else:
             return self.fact[n] * (self.finv[r] * self.finv[n-r] % self.mod) % self.mod
 
+    def nHr(self, n, r):
+        return self.nCr(n-1+r, n-1)
+
 mod = 10**9+7
 Modinv = Modinv(200010, mod)
+
+# nCk を求める
+cnt = Modinv.nCr(n,k)
 ```
 
 modを使えない場合の実装例
