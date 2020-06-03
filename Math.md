@@ -80,3 +80,11 @@ def matrix_pow(X,n):
         n >>= 1
     return ret
 ```
+
+## mod逆元を利用した割り算
+
+```py
+# x = B/A 
+mod = 10**9+7
+x = ((B)*pow(A, mod-2, mod)) % mod
+```
