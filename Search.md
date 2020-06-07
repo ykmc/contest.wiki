@@ -162,3 +162,28 @@ while dq:
         dq.append(e)
 ```
 
+## しゃくとり法
+
+```py
+# 例 : 連続部分列の積 が K の倍数
+ans,Li,Ri = 0,0,0
+prod = 1
+# 右端がN未満なら順次伸ばす
+while Ri < N:
+    # 何かしら処理を行う
+    prod *= S[Ri]
+    # 条件を満たすなら答えを更新
+    if prod <= K:
+        ans = max(ans, Ri-Li+1)
+    # 条件を満たさないなら左端を調整
+    else:
+        # 条件を満たすまで左端を縮める
+        while prod > K:
+            prod //= S[Li]
+            Li += 1
+            # 左端が右端を追い越したらループ抜ける
+            # 直後に右端を伸ばすので不整合は起きない
+            if Li > Ri:
+                break
+    Ri += 1
+```
