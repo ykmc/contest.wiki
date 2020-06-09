@@ -36,6 +36,8 @@ for k in range(N):
 # Dijkstra
 
 ```py
+import heapq
+inf = float("inf")
 def dijkstra(nodeNum, start, adjList):
     cost = [inf]*nodeNum
     cost[start] = 0
