@@ -33,6 +33,24 @@ for k in range(N):
             A[i][j] = min(A[i][j], A[i][k]+A[k][j])
 ```
 
+# Dijkstra
+
+```py
+def dijkstra(nodeNum, start, adjList):
+    cost = [inf]*nodeNum
+    cost[start] = 0
+    hq = [(0,start)]
+    heapq.heapify(hq)
+    while hq:
+        hc, hv = heapq.heappop(hq)
+        for to, c in adjList[hv]:
+            if hc + c >= cost[to]:
+                continue
+            cost[to] = hc + c
+            heapq.heappush(hq, (cost[to],to))
+    return cost
+```
+
 # DAG : Directed acyclic graph (有向非巡回グラフ)
 
 ```py
