@@ -9,6 +9,21 @@ def lcm(a,b):
     return a*b // gcd(a,b)
 ```
 
+## 素因数分解
+
+```py
+def prime_factorize(n):
+    pf={}
+    for i in range(2, int(n**0.5)+1):
+        while n % i == 0:
+            pf[i] = pf.get(i, 0) + 1
+            n //= i
+    if n > 1: pf[n] = 1
+    return pf
+
+#=> {2: 2, 3: 1, 76488470731: 1}
+```
+
 ## 三角形の面積
 
 O(0,0), A(ax,ay), B(bx,by) の時、三角形OABの面積
