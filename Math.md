@@ -21,7 +21,9 @@ def prime_factorize(n):
     if n > 1: pf[n] = 1
     return pf
 
-#=> {2: 2, 3: 1, 76488470731: 1}
+# 使用例
+prime_factorize(2520)
+#=> {2: 3, 3: 2, 5: 1, 7: 1}
 ```
 
 ## 三角形の面積
