@@ -48,8 +48,21 @@ def solve(x):
     xxx
 
 ok = 0
-ng = T
+ng = 10**13+1
 while ng > ok + 1:
+    mid = (ng + ok) // 2
+    if solve(mid):
+        ok = mid
+    else:
+        ng = mid
+
+print(ok)
+```
+
+```py
+ok = 10**13+1
+ng = -1
+while ok - ng > 1:
     mid = (ng + ok) // 2
     if solve(mid):
         ok = mid
